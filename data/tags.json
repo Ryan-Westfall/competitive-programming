@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-08T03:42:17.427Z",
+  "updatedAt": "2026-12-01T06:05:07.824Z",
   "totalUniqueProblems": 643,
   "leetcodeCount": 643,
   "codeforcesCount": 0,
@@ -628,6 +628,10 @@
       "count": 16
     },
     {
+      "tag": "number-theory",
+      "count": 15
+    },
+    {
       "tag": "counting",
       "count": 15
     },
@@ -637,10 +641,6 @@
     },
     {
       "tag": "monotonic-stack",
-      "count": 15
-    },
-    {
-      "tag": "number-theory",
       "count": 15
     },
     {
@@ -688,6 +688,10 @@
       "count": 8
     },
     {
+      "tag": "greatest-common-divisor",
+      "count": 7
+    },
+    {
       "tag": "bracket-sequences",
       "count": 7
     },
@@ -696,12 +700,12 @@
       "count": 7
     },
     {
-      "tag": "greatest-common-divisor",
+      "tag": "merge-sort",
       "count": 7
     },
     {
-      "tag": "merge-sort",
-      "count": 7
+      "tag": "euclidean-algorithm",
+      "count": 6
     },
     {
       "tag": "knapsack-problem",
@@ -709,10 +713,6 @@
     },
     {
       "tag": "dijkstra",
-      "count": 6
-    },
-    {
-      "tag": "euclidean-algorithm",
       "count": 6
     },
     {
@@ -748,15 +748,15 @@
       "count": 5
     },
     {
+      "tag": "combinatorics",
+      "count": 4
+    },
+    {
       "tag": "bitmask",
       "count": 4
     },
     {
       "tag": "0-1-knapsack",
-      "count": 4
-    },
-    {
-      "tag": "combinatorics",
       "count": 4
     },
     {
@@ -784,11 +784,11 @@
       "count": 4
     },
     {
-      "tag": "data-stream",
+      "tag": "least-common-multiple",
       "count": 3
     },
     {
-      "tag": "least-common-multiple",
+      "tag": "data-stream",
       "count": 3
     },
     {
@@ -840,6 +840,10 @@
       "count": 3
     },
     {
+      "tag": "inclusion-exclusion-principle",
+      "count": 2
+    },
+    {
       "tag": "longest-increasing-subsequence",
       "count": 2
     },
@@ -865,10 +869,6 @@
     },
     {
       "tag": "a-search",
-      "count": 2
-    },
-    {
-      "tag": "inclusion-exclusion-principle",
       "count": 2
     },
     {

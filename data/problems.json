@@ -1,6 +1,38 @@
 [
   {
     "platform": "leetcode",
+    "id": "ugly-number-iii",
+    "title": "Ugly Number III",
+    "url": "https://leetcode.com/problems/ugly-number-iii/",
+    "language": "python3",
+    "solvedAt": "2026-12-01T06:04:51.000Z",
+    "difficulty": "Medium",
+    "frontendId": "1201",
+    "questionId": "1307",
+    "dir": "leetcode/1307-ugly-number-iii",
+    "tags": [
+      "math",
+      "binary-search",
+      "combinatorics",
+      "number-theory",
+      "least-common-multiple",
+      "euclidean-algorithm",
+      "greatest-common-divisor",
+      "inclusion-exclusion-principle"
+    ],
+    "tagNames": [
+      "Math",
+      "Binary Search",
+      "Combinatorics",
+      "Number Theory",
+      "Least Common Multiple",
+      "Euclidean Algorithm",
+      "Greatest Common Divisor",
+      "Inclusion-Exclusion Principle"
+    ]
+  },
+  {
+    "platform": "leetcode",
     "id": "count-servers-that-communicate",
     "title": "Count Servers that Communicate",
     "url": "https://leetcode.com/problems/count-servers-that-communicate/",
@@ -3063,38 +3095,6 @@
       "Math",
       "Dynamic Programming",
       "Heap (Priority Queue)"
-    ]
-  },
-  {
-    "platform": "leetcode",
-    "id": "ugly-number-iii",
-    "title": "Ugly Number III",
-    "url": "https://leetcode.com/problems/ugly-number-iii/",
-    "language": "python3",
-    "solvedAt": "2026-08-27T22:51:44.000Z",
-    "difficulty": "Medium",
-    "frontendId": "1201",
-    "questionId": "1307",
-    "dir": "leetcode/1307-ugly-number-iii",
-    "tags": [
-      "math",
-      "binary-search",
-      "combinatorics",
-      "number-theory",
-      "least-common-multiple",
-      "euclidean-algorithm",
-      "greatest-common-divisor",
-      "inclusion-exclusion-principle"
-    ],
-    "tagNames": [
-      "Math",
-      "Binary Search",
-      "Combinatorics",
-      "Number Theory",
-      "Least Common Multiple",
-      "Euclidean Algorithm",
-      "Greatest Common Divisor",
-      "Inclusion-Exclusion Principle"
     ]
   },
   {

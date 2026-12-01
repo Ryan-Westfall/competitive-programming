@@ -4,11 +4,11 @@
 **ID:** 1201
 **Difficulty:** Medium
 **Tags:** Math, Binary Search, Combinatorics, Number Theory, Least Common Multiple, Euclidean Algorithm, Greatest Common Divisor, Inclusion-Exclusion Principle
-**Companies:** Amazon, American Express
+**Companies:** American Express
 **Language:** Python3
 **Runtime:** 0 ms (100.0%)
-**Memory:** 19.4 MB (28.7%)
-**Submitted:** 2026-08-27
+**Memory:** 19.3 MB (40.7%)
+**Submitted:** 2026-12-01
 **Link:** https://leetcode.com/problems/ugly-number-iii/
 
 ## Description
